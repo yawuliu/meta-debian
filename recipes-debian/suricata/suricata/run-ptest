@@ -1,6 +1,0 @@
-#!/bin/sh
-
-suricata -u | \
-	sed -u \
-		-e 's/^\(.*\)pass$/PASS: \1/g' \
-		-e 's/^\(.*\)FAILED$/FAIL: \1/g'

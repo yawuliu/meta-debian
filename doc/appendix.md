@@ -4,7 +4,7 @@ Appendix
 Version comparison
 ------------------
 Below is the packages version comparison between Debian 10 and Poky.
-The comparison is done with Poky 2.6 (thud), 2.7 (warrior) and 2.8 (master).
+The comparison is done with Poky 2.6 (thud), 2.7 (scarthgap) and 2.8 (master).
 
 *Note: Poky 2.8 has not released yet, so we use the current branch master instead.*
 ```

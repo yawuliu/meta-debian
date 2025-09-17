@@ -21,7 +21,7 @@ of the following Debian version. These recipes are compatible
 with the following Yocto Project version.
 
 * Debian GNU/Linux 10 (buster)
-* Yocto Project 2.7 (warrior)
+* Yocto Project 2.7 (scarthgap)
 
 Supported Build Environment
 ===========================
@@ -43,13 +43,13 @@ Setup build environment
 In case of using the [supported build environment](#supported-build-environment),
 run the following commands.
 
-    $ git clone -b warrior git://git.yoctoproject.org/poky.git
-    $ git clone -b warrior https://github.com/meta-debian/meta-debian.git poky/meta-debian
+    $ git clone -b scarthgap git://git.yoctoproject.org/poky.git
+    $ git clone -b scarthgap https://github.com/meta-debian/meta-debian.git poky/meta-debian
     $ sudo ./poky/meta-debian/scripts/install-deps.sh
 
 Otherwise, use the docker container.
 
-    $ git clone -b warrior https://github.com/meta-debian/meta-debian.git
+    $ git clone -b scarthgap https://github.com/meta-debian/meta-debian.git
     $ make -C meta-debian/docker
 
 Build target images

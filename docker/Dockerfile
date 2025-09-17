@@ -9,7 +9,7 @@ ENV USER deby
 ENV PASS deby
 ENV HOME /home/deby
 ENV POKY_GIT_URL https://git.yoctoproject.org/git/poky
-ENV POKY_REV warrior
+ENV POKY_REV scarthgap
 
 RUN bash -c 'if test -n "$http_proxy"; then echo "Acquire::http::proxy \"$http_proxy\";" > /etc/apt/apt.conf.d/99proxy; fi'
 RUN sed -i 's/deb.debian.org/archive.debian.org/g' /etc/apt/sources.list

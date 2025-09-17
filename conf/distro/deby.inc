@@ -1,26 +1,26 @@
 DISTRO_NAME = "Deby"
-DISTRO_VERSION = "10.0"
-DISTRO_CODENAME = "buster"
+DISTRO_VERSION = "13.0"
+DISTRO_CODENAME = "trixie"
 SDK_VENDOR = "-debysdk"
 SDK_VERSION := "${DISTRO_VERSION}"
 
 MAINTAINER = "meta-debian Development Team"
 TARGET_VENDOR = "-deby"
 
-DEBIAN_MIRROR = "http://archive.debian.org/debian/pool"
+DEBIAN_MIRROR = "https://mirrors.ustc.edu.cn/debian/pool"
 
 # Using the package versions provided in the security update mirror
 # is now necessary to pull updates by Debian LTS
-DEBIAN_SECURITY_UPDATE_MIRROR ?= "http://archive.debian.org/debian-security/pool/updates"
+DEBIAN_SECURITY_UPDATE_MIRROR ?= "https://mirrors.ustc.edu.cn/debian-security/pool/updates"
 
-# Extended LTS Updates for Debian 10 Buster
-DEBIAN_ELTS_SECURITY_UPDATE_MIRROR ?= "http://deb.freexian.com/extended-lts/pool"
+# Extended LTS Updates for Debian 13 Trixie
+DEBIAN_ELTS_SECURITY_UPDATE_MIRROR ?= ""
 
 # Add an eventhandler that generates DEBIAN_SRC_URI information
 # from Debian apt repository.
 INHERIT += "debian-source"
 
-# currently only Debian 10 buster is tested
+# currently only Debian 13 trixie is tested
 # In Debian, tested distro names given by distro_identifier()
 # depend on the following command and files:
 # 1. lsb_release -ir => Debian-testing
@@ -38,6 +38,6 @@ TCMODE ?= "deby"
 require conf/distro/include/debian-preferred-provider.inc
 
 # WORKAROUND for https://bugzilla.yoctoproject.org/show_bug.cgi?id=13338
-TOOLCHAIN_TARGET_TASK_remove = "target-sdk-provides-dummy"
+TOOLCHAIN_TARGET_TASK:remove = "target-sdk-provides-dummy"
 
 ROOT_HOME = "/root"
